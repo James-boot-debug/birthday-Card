@@ -1,0 +1,73 @@
+body {
+    font-family: 'Happy Moneky', cursive;
+    background: #a2d2ff;
+    background: linear-gradient(#a2d2ff, #f135b3);
+    color: #ffffff;
+    text-align: center;
+}
+
+.header {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    text-shadow: 0px 0px 4px black;
+}
+
+#baby {
+    width: 200px;
+    border-radius: 50%;
+    border: 6px solid #EFB0C0;
+    box-shadow: 0px 0px 4px black;
+}
+
+.t, .y, .d {
+    text-shadow: 0px 0px 1px black;
+}
+
+.y, .d {
+    background: #EFB0C0;
+    padding: 4px 10px;
+    border-radius: 5px;
+    box-shadow: 0px 0px 4px black;
+    margin: 30px 0px 0px 0;
+}
+
+.gift-section {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+.gift-img {
+    width: 400px;
+    height: 400px;
+    margin-top: 10px;
+    border: 6px solid white;
+    border-radius: 10px;
+    background-image: url("img/gift.webp");
+    background-size: cover;
+}
+
+#gift-img-happy:hover {
+    background-image: url(https://media1.giphy.com/media/v1.Y2lkPTc5MGI3NjExbWJmd2xvZXJiZmRyeGlkazhoNW94N3Zta3FseDlrOTZlN3pqeW9tbCZlcD12MV9pbnRlcm5hbF9naWZfYnlfaWQmY3Q9Zw/TdfyKrN7HGTIY/giphy.gif);
+    background-size: 400px;
+}
+
+#gift-img-hot:hover {
+    background-image: url(https://media3.giphy.com/media/v1.Y2lkPTc5MGI3NjExNGc4cHQ3YW1tODlzbmRpOGNpc2w1aTl3bHJjMmNpd2FyaDZnZXVoMyZlcD12MV9pbnRlcm5hbF9naWZfYnlfaWQmY3Q9Zw/l2JeaWUfi9lHyT24U/giphy.gif);
+    background-size: 400px;
+}
+
+
+.gift-title {
+    margin-bottom: 5px;
+}
+.gift-hint {
+    margin-top: 5px;
+}
+
+.foot {
+    width: 400px;
+    margin: 40px auto 20px;
+    font-style: italic;
+}
